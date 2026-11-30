@@ -8,7 +8,7 @@ Rifja is a local CLI for resuming engineering work across agent sessions, projec
 
 [![CI](https://github.com/0merUfuk/rifja/actions/workflows/ci.yml/badge.svg)](https://github.com/0merUfuk/rifja/actions/workflows/ci.yml)
 
-Version **0.4.1**. Licensed under [MIT](LICENSE). Runtime collection and queries
+Version **0.4.2** ([release](https://github.com/0merUfuk/rifja/releases/tag/v0.4.2)). Licensed under [MIT](LICENSE). Runtime collection and queries
 need no network, model service or paid account.
 
 ## Project film
@@ -125,3 +125,5 @@ Output files must not already exist. Exports include accepted project/global mem
 On macOS, state defaults to `~/Library/Application Support/Rifja`. On other supported Unix environments it defaults to `$XDG_DATA_HOME/rifja`, or `~/.local/share/rifja` when that variable is unset. Set `RIFJA_HOME` or pass `--home PATH` to use a separate state directory. Existing legacy state is reused in place and `SESSION_VISUALIZER_HOME` remains supported. If both default directories exist, select one explicitly; Rifja will not silently merge or discard either. See the [precedence rules](docs/identity.md#state-and-command-compatibility).
 
 Source transcripts and repository contents are read-only inputs. The application writes its own local state, explicit exports and backups. Secret redaction is best effort, not encryption or a guarantee that every sensitive value is removed. Review exports before sharing them. Deleting the program does not delete its state, backups, exports or producer transcripts.
+
+See [release scope](CLOSURE.md).

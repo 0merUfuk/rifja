@@ -126,4 +126,4 @@ On macOS, state defaults to `~/Library/Application Support/Rifja`. On other supp
 
 Source transcripts and repository contents are read-only inputs. The application writes its own local state, explicit exports and backups. Secret redaction is best effort, not encryption or a guarantee that every sensitive value is removed. Review exports before sharing them. Deleting the program does not delete its state, backups, exports or producer transcripts.
 
-See [release scope](CLOSURE.md).
+See [release scope](docs/releases.md#published-release-scope).

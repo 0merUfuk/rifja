@@ -299,3 +299,7 @@ Initial local CLI candidate: configured provider ingestion, Git/worktree
 observations, evidence-linked continuity, memory, export and recovery. Its
 original verification results remain historical evidence; rc2 addresses
 additional acceptance failures found after that delivery.
+
+## Published release scope
+
+[Rifja v0.4.2](https://github.com/0merUfuk/rifja/releases/tag/v0.4.2) is a published release. The [README](../README.md) explains installation and supported platforms; [acceptance](acceptance.md) describes the evidence and boundaries. This record refers to that release, not a claim that later development is complete.
